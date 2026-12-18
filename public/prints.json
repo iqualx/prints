@@ -5,14 +5,13 @@
     "size": "88 × 109 × 4 mm",
     "colors": ["Black", "Yellow", "Navy", "Red"],
     "notes": [
-      "Open the .3mf in Bambu Studio.",
-      "Assign filaments to each part: black body/rim, yellow, navy, red (4 AMS slots).",
+      "Open the .3mf in Bambu Studio. Colors are already assigned.",
+      "Load 4 colors in the AMS: black, yellow, navy, red. Then match them to the slots in Studio.",
       "Layer height 0.2 mm. The colors are the top 0.6 mm (3 layers).",
       "Optional: flip it 180° on X to print face-down on a textured plate. Fewer color swaps and a nicer face."
     ],
     "files": [
-      { "label": "3MF (Bambu Studio, 4 parts)", "href": "files/erfd-coaster/ERFD_shield_coaster.3mf" },
-      { "label": "STLs (one per color, zip)", "href": "files/erfd-coaster/ERFD_shield_coaster_STLs.zip" }
+      { "label": "Download 3MF", "href": "files/erfd-coaster/ER-Coaster.3mf" }
     ]
   }
 ]
