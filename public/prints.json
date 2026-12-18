@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Eaton Rapids FD Shield Coaster",
+    "image": "files/erfd-coaster/preview.png",
+    "size": "88 × 109 × 4 mm",
+    "colors": ["Black", "Yellow", "Navy", "Red"],
+    "notes": [
+      "Open the .3mf in Bambu Studio. When it asks to load as a single object with multiple parts, click Yes.",
+      "Assign filaments: black body/rim, yellow, navy, red (4 AMS slots).",
+      "Layer height 0.2 mm. The colors are the top 0.6 mm (3 layers).",
+      "Optional: flip it 180° on X to print face-down on a textured plate. Fewer color swaps and a nicer face."
+    ],
+    "files": [
+      { "label": "3MF (Bambu Studio, 4 parts)", "href": "files/erfd-coaster/ERFD_shield_coaster.3mf" },
+      { "label": "STLs (one per color, zip)", "href": "files/erfd-coaster/ERFD_shield_coaster_STLs.zip" }
+    ]
+  }
+]
